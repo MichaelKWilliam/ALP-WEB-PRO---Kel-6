@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas - FitFlex Gym</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="bg-white text-gray-900 min-h-screen flex flex-col">
+
+<header class="bg-gray-950 text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+        <a href="index.html" class="text-white font-black text-xl tracking-widest hover:text-red-500 transition-colors">
+            FIT<span class="text-red-500">FLEX</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-1">
+            <a href="index.html" class="nav-link px-4 py-2 text-sm font-semibold text-gray-300 hover:text-white">HOME</a>
+            <a href="classes.html" class="nav-link px-4 py-2 text-sm font-semibold text-red-500">KELAS</a>
+            <a href="trainers.html" class="nav-link px-4 py-2 text-sm font-semibold text-gray-300 hover:text-white">TRAINER</a>
+            <a href="login.html" class="nav-link px-4 py-2 text-sm font-semibold text-gray-300 hover:text-white">LOGIN</a>
+            <a href="register.html" class="btn-red ml-3 text-sm !px-5 !py-2">DAFTAR</a>
+        </nav>
+        <button id="hamburger" onclick="toggleMenu()" class="md:hidden hamburger-btn" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu md:hidden">
+        <div class="px-6 py-4 flex flex-col gap-1">
+            <a href="index.html" class="mobile-nav-link text-gray-300">HOME</a>
+            <a href="classes.html" class="mobile-nav-link text-red-500">KELAS</a>
+            <a href="trainers.html" class="mobile-nav-link text-gray-300">TRAINER</a>
+            <a href="login.html" class="mobile-nav-link text-gray-300">LOGIN</a>
+            <a href="register.html" class="btn-red text-center text-sm mt-2">DAFTAR</a>
+        </div>
+    </div>
+</header>
+
+<div id="toast"></div>
+
+<div class="bg-gray-950 text-white py-12 px-6">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="text-3xl font-black mb-1">DAFTAR <span class="text-red-500">KELAS</span></h1>
+        <p class="text-gray-400 text-sm">Pilih program latihan yang sesuai dengan kamu</p>
+    </div>
+</div>
+
+<main class="max-w-6xl mx-auto px-6 py-12 flex-1">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="class-card observe-fade">
+            <div class="img-wrap"><img src="bicep.png" alt="Biceps Builder"></div>
+            <div class="p-5">
+                <h3 class="font-bold text-gray-900 text-base mb-2">Biceps Builder</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-3">Memperkuat kekuatan tangan dengan cepat dan efisien.</p>
+                <p class="text-xs text-gray-400 mb-1"><strong class="text-gray-600">Jadwal:</strong> Senin &amp; Rabu, 07:00</p>
+                <p class="text-xs text-gray-400 mb-1"><strong class="text-gray-600">Trainer:</strong> Trainer A</p>
+                <p class="text-xs text-gray-400 mb-4"><strong class="text-gray-600">Kapasitas:</strong> 20 orang</p>
+                <p class="text-xs text-gray-400 mt-3">
+                    <a href="login.html" class="text-red-500 font-semibold hover:underline">Login</a> atau
+                    <a href="register.html" class="text-red-500 font-semibold hover:underline">daftar sebagai member</a> untuk booking kelas ini.
+                </p>
+            </div>
+        </div>
+
+        <div class="class-card observe-fade">
+            <div class="img-wrap"><img src="yoga.jpg" alt="Yoga Morning"></div>
+            <div class="p-5">
+                <h3 class="font-bold text-gray-900 text-base mb-2">Yoga Morning</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-3">Yoga pagi untuk keseimbangan tubuh dan pikiran.</p>
+                <p class="text-xs text-gray-400 mb-1"><strong class="text-gray-600">Jadwal:</strong> Selasa &amp; Kamis, 06:00</p>
+                <p class="text-xs text-gray-400 mb-1"><strong class="text-gray-600">Trainer:</strong> Trainer B</p>
+                <p class="text-xs text-gray-400 mb-4"><strong class="text-gray-600">Kapasitas:</strong> 15 orang</p>
+                <p class="text-xs text-gray-400 mt-3">
+                    <a href="login.html" class="text-red-500 font-semibold hover:underline">Login</a> atau
+                    <a href="register.html" class="text-red-500 font-semibold hover:underline">daftar sebagai member</a> untuk booking kelas ini.
+                </p>
+            </div>
+        </div>
+
+        <div class="class-card observe-fade">
+            <div class="img-wrap"><img src="sixpack.jpg" alt="Six Pack Program"></div>
+            <div class="p-5">
+                <h3 class="font-bold text-gray-900 text-base mb-2">Six Pack Program</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-3">Perut bisa six pack dalam 1 bulan latihan intensif.</p>
+                <p class="text-xs text-gray-400 mb-1"><strong class="text-gray-600">Jadwal:</strong> Senin, Rabu &amp; Jumat, 09:00</p>
+                <p class="text-xs text-gray-400 mb-1"><strong class="text-gray-600">Trainer:</strong> Trainer C</p>
+                <p class="text-xs text-gray-400 mb-4"><strong class="text-gray-600">Kapasitas:</strong> 20 orang</p>
+                <p class="text-xs text-gray-400 mt-3">
+                    <a href="login.html" class="text-red-500 font-semibold hover:underline">Login</a> atau
+                    <a href="register.html" class="text-red-500 font-semibold hover:underline">daftar sebagai member</a> untuk booking kelas ini.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<footer class="bg-gray-950 text-gray-500 text-center py-8 text-sm mt-auto">
+    <p class="text-white font-bold text-base tracking-widest mb-1">FIT<span class="text-red-500">FLEX</span> GYM</p>
+    <p>&copy; 2025 FitFlex Gym. All rights reserved.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById('mobile-menu').classList.toggle('open');
+    document.getElementById('hamburger').classList.toggle('open');
+}
+document.addEventListener('DOMContentLoaded', function() {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('fade-in'); observer.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.observe-fade').forEach(el => observer.observe(el));
+});
+</script>
+</body>
+</html>
